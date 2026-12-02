@@ -1,0 +1,15 @@
+C:\Users\aldrich\Downloads\OilChangeReminder2\OilChangeReminder\bin\Debug\net10.0-windows\OilChangeReminder.exe
+C:\Users\aldrich\Downloads\OilChangeReminder2\OilChangeReminder\bin\Debug\net10.0-windows\OilChangeReminder.deps.json
+C:\Users\aldrich\Downloads\OilChangeReminder2\OilChangeReminder\bin\Debug\net10.0-windows\OilChangeReminder.runtimeconfig.json
+C:\Users\aldrich\Downloads\OilChangeReminder2\OilChangeReminder\bin\Debug\net10.0-windows\OilChangeReminder.dll
+C:\Users\aldrich\Downloads\OilChangeReminder2\OilChangeReminder\bin\Debug\net10.0-windows\OilChangeReminder.pdb
+C:\Users\aldrich\Downloads\OilChangeReminder2\OilChangeReminder\obj\Debug\net10.0-windows\OilChangeReminder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aldrich\Downloads\OilChangeReminder2\OilChangeReminder\obj\Debug\net10.0-windows\OilChangeReminder.AssemblyInfoInputs.cache
+C:\Users\aldrich\Downloads\OilChangeReminder2\OilChangeReminder\obj\Debug\net10.0-windows\OilChangeReminder.AssemblyInfo.cs
+C:\Users\aldrich\Downloads\OilChangeReminder2\OilChangeReminder\obj\Debug\net10.0-windows\OilChangeReminder.csproj.CoreCompileInputs.cache
+C:\Users\aldrich\Downloads\OilChangeReminder2\OilChangeReminder\obj\Debug\net10.0-windows\OilChangeReminder.dll
+C:\Users\aldrich\Downloads\OilChangeReminder2\OilChangeReminder\obj\Debug\net10.0-windows\refint\OilChangeReminder.dll
+C:\Users\aldrich\Downloads\OilChangeReminder2\OilChangeReminder\obj\Debug\net10.0-windows\OilChangeReminder.pdb
+C:\Users\aldrich\Downloads\OilChangeReminder2\OilChangeReminder\obj\Debug\net10.0-windows\OilChangeReminder.genruntimeconfig.cache
+C:\Users\aldrich\Downloads\OilChangeReminder2\OilChangeReminder\obj\Debug\net10.0-windows\ref\OilChangeReminder.dll
+C:\Users\aldrich\Downloads\OilChangeReminder2\OilChangeReminder\obj\Debug\net10.0-windows\OilChang.94F0E9ED.Up2Date
